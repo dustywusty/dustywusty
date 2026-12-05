@@ -13,7 +13,7 @@
 <p>
 <!-- contrib:start -->
 <a href="https://github.com/CopilotKit/CopilotKit"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/gen/contrib-CopilotKit--CopilotKit-dark.svg"><img src="assets/gen/contrib-CopilotKit--CopilotKit-light.svg" height="26" alt="CopilotKit/CopilotKit (39.1k stars)"></picture></a><br>
-<a href="https://github.com/ag-ui-protocol/ag-ui"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/gen/contrib-ag-ui-protocol--ag-ui-dark.svg"><img src="assets/gen/contrib-ag-ui-protocol--ag-ui-light.svg" height="26" alt="ag-ui-protocol/ag-ui (22.6k stars)"></picture></a><br>
+<a href="https://github.com/ag-ui-protocol/ag-ui"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/gen/contrib-ag-ui-protocol--ag-ui-dark.svg"><img src="assets/gen/contrib-ag-ui-protocol--ag-ui-light.svg" height="26" alt="ag-ui-protocol/ag-ui (22.7k stars)"></picture></a><br>
 <a href="https://github.com/CocoaPods/CocoaPods"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/gen/contrib-CocoaPods--CocoaPods-dark.svg"><img src="assets/gen/contrib-CocoaPods--CocoaPods-light.svg" height="26" alt="CocoaPods/CocoaPods (14.8k stars)"></picture></a><br>
 <a href="https://github.com/CopilotKit/OpenBot"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/gen/contrib-CopilotKit--OpenBot-dark.svg"><img src="assets/gen/contrib-CopilotKit--OpenBot-light.svg" height="26" alt="CopilotKit/OpenBot (14.7k stars)"></picture></a><br>
 <a href="https://github.com/fibjs/fibjs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/gen/contrib-fibjs--fibjs-dark.svg"><img src="assets/gen/contrib-fibjs--fibjs-light.svg" height="26" alt="fibjs/fibjs (3.1k stars)"></picture></a><br>
